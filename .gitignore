@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+.env
+*.log
+jar
+*.jar
+cookies*.txt
+.worktrees/
