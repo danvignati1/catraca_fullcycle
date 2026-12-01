@@ -1,0 +1,21 @@
+<h1>Meus eventos</h1>
+<p><a href="/org/events/new">Novo evento</a></p>
+<% if (!events.length) { %>
+  <p>Nenhum evento cadastrado.</p>
+<% } else { %>
+  <table class="events">
+    <thead>
+      <tr><th>Nome</th><th>Data</th><th>Status</th><th></th></tr>
+    </thead>
+    <tbody>
+      <% events.forEach(function (e) { %>
+        <tr data-event-id="<%= e.id %>">
+          <td><%= e.name %></td>
+          <td><%= formatDateTime(e.starts_at) %></td>
+          <td class="status status-<%= e.status %>"><%= EVENT_STATUS_LABELS[e.status] %></td>
+          <td><a href="/org/events/<%= e.id %>">Gerenciar</a></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+<% } %>

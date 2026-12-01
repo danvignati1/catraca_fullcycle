@@ -1,0 +1,40 @@
+<p><a href="/org/events">&larr; Meus eventos</a></p>
+<h1><%= event.name %></h1>
+<%- include('../partials/errors') %>
+
+<section class="event-details" data-event-id="<%= event.id %>">
+  <dl>
+    <dt>Status</dt><dd class="status status-<%= event.status %>" data-field="status"><%= EVENT_STATUS_LABELS[event.status] %></dd>
+    <dt>Data de início</dt><dd data-field="startsAt"><%= formatDateTime(event.starts_at) %></dd>
+    <dt>Local</dt><dd data-field="venue"><%= event.venue %></dd>
+    <dt>Lotação</dt><dd data-field="capacity"><%= event.capacity %></dd>
+    <dt>Preço</dt><dd data-field="price"><%= formatBRL(event.price_cents) %></dd>
+  </dl>
+  <% if (event.status === 'cancelled') { %>
+    <p class="event-cancelled">Evento cancelado</p>
+  <% } %>
+</section>
+
+<% if (canPublish) { %>
+  <section class="event-publish">
+    <form method="post" action="/org/events/<%= event.id %>/publish">
+      <button type="submit">Publicar</button>
+    </form>
+  </section>
+<% } %>
+
+<% if (canEdit) { %>
+  <section class="event-edit">
+    <h2>Editar evento</h2>
+    <form class="stack" method="post" action="/org/events/<%= event.id %>">
+      <%- include('_event-form') %>
+      <button type="submit">Salvar alterações</button>
+    </form>
+  </section>
+<% } %>
+
+<% sections.forEach(function (s) { %>
+  <section class="management-section" data-section="<%= s.key %>">
+    <%- s.html %>
+  </section>
+<% }) %>
