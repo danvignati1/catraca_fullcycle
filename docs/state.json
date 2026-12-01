@@ -1,6 +1,6 @@
 {
   "project": "catraca",
-  "updatedAt": "2026-12-01T12:17:41.708Z",
+  "updatedAt": "2026-12-01T12:26:12.567Z",
   "features": {
     "F01": {
       "name": "Fundação & harness",
@@ -13,10 +13,10 @@
     "F02": {
       "name": "Gestão de eventos",
       "wave": 2,
-      "status": "planned",
+      "status": "done",
       "branch": "feat/F02-eventos",
-      "pr": null,
-      "latestReport": null
+      "pr": "https://github.com/danvignati1/catraca_fullcycle/pull/2",
+      "latestReport": "docs/features/F02-eventos/reports/eval-20261201-0925.md"
     },
     "F03": {
       "name": "Vendas, gateway e vitrine",
