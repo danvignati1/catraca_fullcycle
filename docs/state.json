@@ -1,14 +1,65 @@
 {
   "project": "catraca",
-  "updatedAt": "2026-12-01T00:00:00-03:00",
+  "updatedAt": "2026-12-01T12:17:41.708Z",
   "features": {
-    "F01": { "name": "Fundação & harness", "wave": 1, "status": "planned", "branch": "feat/F01-fundacao", "pr": null, "latestReport": null },
-    "F02": { "name": "Gestão de eventos", "wave": 2, "status": "planned", "branch": "feat/F02-eventos", "pr": null, "latestReport": null },
-    "F03": { "name": "Vendas, gateway e vitrine", "wave": 3, "status": "planned", "branch": "feat/F03-vendas", "pr": null, "latestReport": null },
-    "F04": { "name": "API de parceiros", "wave": 4, "status": "planned", "branch": "feat/F04-api-parceiros", "pr": null, "latestReport": null },
-    "F05": { "name": "Check-in & painel", "wave": 4, "status": "planned", "branch": "feat/F05-checkin-painel", "pr": null, "latestReport": null },
-    "F06": { "name": "Cancelamento", "wave": 4, "status": "planned", "branch": "feat/F06-cancelamento", "pr": null, "latestReport": null }
+    "F01": {
+      "name": "Fundação & harness",
+      "wave": 1,
+      "status": "done",
+      "branch": "feat/F01-fundacao",
+      "pr": "https://github.com/danvignati1/catraca_fullcycle/pull/1",
+      "latestReport": "docs/features/F01-fundacao/reports/eval-20261201-0917.md"
+    },
+    "F02": {
+      "name": "Gestão de eventos",
+      "wave": 2,
+      "status": "planned",
+      "branch": "feat/F02-eventos",
+      "pr": null,
+      "latestReport": null
+    },
+    "F03": {
+      "name": "Vendas, gateway e vitrine",
+      "wave": 3,
+      "status": "planned",
+      "branch": "feat/F03-vendas",
+      "pr": null,
+      "latestReport": null
+    },
+    "F04": {
+      "name": "API de parceiros",
+      "wave": 4,
+      "status": "planned",
+      "branch": "feat/F04-api-parceiros",
+      "pr": null,
+      "latestReport": null
+    },
+    "F05": {
+      "name": "Check-in & painel",
+      "wave": 4,
+      "status": "planned",
+      "branch": "feat/F05-checkin-painel",
+      "pr": null,
+      "latestReport": null
+    },
+    "F06": {
+      "name": "Cancelamento",
+      "wave": 4,
+      "status": "planned",
+      "branch": "feat/F06-cancelamento",
+      "pr": null,
+      "latestReport": null
+    }
   },
-  "integration": { "status": "planned", "latestReport": null },
-  "statusValues": ["planned", "in_progress", "in_review", "changes_requested", "done"]
+  "integration": {
+    "status": "planned",
+    "latestReport": null
+  },
+  "statusValues": [
+    "planned",
+    "in_progress",
+    "in_review",
+    "changes_requested",
+    "done"
+  ]
 }
