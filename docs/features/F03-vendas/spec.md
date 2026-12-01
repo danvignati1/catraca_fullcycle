@@ -44,7 +44,7 @@ Ordem (igual à API): 1) valida `buyerEmail` (`isEmail`) e `cardNumber` (`/^\d{1
 | `GET /` | público | Vitrine: `listOnSale()`; cada card com nome, data, local, preço (`R$`), vagas disponíveis e link `/events/:id`. Se `availableSeats = 0`, mostra `Ingressos esgotados`. Sem eventos: "Nenhum evento à venda". |
 | `GET /events/:id` | público | `getOnSale` ou 404. Mostra dados e: visitante → link "Entre para comprar" (`/login?next=/events/:id`); participante → formulário `cardNumber` + botão "Comprar ingresso" se houver vaga, senão `Ingressos esgotados` **no lugar do formulário**; organizador → aviso "Organizadores não compram ingressos". |
 | `POST /events/:id/purchase` | `requireRole('participant')` | `purchase({channel:'web', userId, buyerEmail: user.email, cardNumber})`. ok → `302 /my/tickets` com flash `Compra recebida! Status: pendente`. `sold_out` → 409 re-renderizando a página do evento com `Ingressos esgotados`. `invalid_request` → 422 com `Número do cartão deve ter 16 dígitos`. `event_not_available` → 404. |
-| `GET /my/tickets` | `requireRole('participant')` | "Meus ingressos": tabela com evento (nome + data), status (rótulo pt de `STATUS_LABELS`, ex. `pendente`, `confirmado`) e código, só do usuário logado, mais recentes primeiro. Sem cache. |
+| `GET /my/tickets` | `requireRole('participant')` | "Meus ingressos": tabela com evento (nome + data), status (rótulo pt de `STATUS_LABELS`, ex. `pendente`, `confirmado`) e código, só do usuário logado, mais recentes primeiro. Sem cache. Cada linha `<tr data-event-id="evt_…" data-status="pending|confirmed|…">` e o código em `<td class="ticket-code">CODIGO</td>` (âncoras estáveis para o fluxo automatizado). |
 
 Visitante em rotas de participante → `302 /login?next=…` (F01).
 
