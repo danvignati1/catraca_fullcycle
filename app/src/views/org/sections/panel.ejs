@@ -1,0 +1,11 @@
+<h2>Painel</h2>
+<% if (stats) { %>
+<dl class="panel-stats">
+  <dt>Confirmados</dt><dd data-stat="confirmed"><%= stats.confirmed %></dd>
+  <dt>Pendentes</dt><dd data-stat="pending"><%= stats.pending %></dd>
+  <dt>Check-ins</dt><dd data-stat="checkins"><%= stats.checkins %></dd>
+  <dt>Vagas disponíveis</dt><dd data-stat="available"><%= stats.availableSeats %></dd>
+  <dt>Receita</dt><dd data-stat="revenue"><%= formatBRL(stats.revenueCents) %></dd>
+  <dt>Estornados</dt><dd data-stat="refunded"><%= stats.refunded %></dd>
+</dl>
+<% } %>

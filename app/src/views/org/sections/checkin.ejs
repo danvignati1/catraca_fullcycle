@@ -1,0 +1,10 @@
+<h2>Check-in</h2>
+<form class="checkin-form" method="post" action="/org/events/<%= event.id %>/checkin">
+  <label>Código do ingresso
+    <input type="text" name="code" required autocomplete="off" autocapitalize="characters" maxlength="32">
+  </label>
+  <button type="submit">Validar</button>
+</form>
+<% if (sectionMessage) { %>
+  <p class="checkin-result" data-ok="<%= sectionMessage.ok ? 'true' : 'false' %>"><%= sectionMessage.message %></p>
+<% } %>
