@@ -37,18 +37,18 @@
     "F05": {
       "name": "Check-in & painel",
       "wave": 4,
-      "status": "planned",
+      "status": "done",
       "branch": "feat/F05-checkin-painel",
-      "pr": null,
-      "latestReport": null
+      "pr": "https://github.com/danvignati1/catraca_fullcycle/pull/4",
+      "latestReport": "docs/features/F05-checkin-painel/reports/eval-20261201-0946.md"
     },
     "F06": {
       "name": "Cancelamento",
       "wave": 4,
-      "status": "planned",
+      "status": "done",
       "branch": "feat/F06-cancelamento",
-      "pr": null,
-      "latestReport": null
+      "pr": "https://github.com/danvignati1/catraca_fullcycle/pull/5",
+      "latestReport": "docs/features/F06-cancelamento/reports/eval-20261201-0946.md"
     }
   },
   "integration": {
