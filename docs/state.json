@@ -1,6 +1,6 @@
 {
   "project": "catraca",
-  "updatedAt": "2026-12-01T12:39:00.326Z",
+  "updatedAt": "2026-12-01T12:46:42.712Z",
   "features": {
     "F01": {
       "name": "Fundação & harness",
@@ -37,10 +37,10 @@
     "F05": {
       "name": "Check-in & painel",
       "wave": 4,
-      "status": "planned",
+      "status": "done",
       "branch": "feat/F05-checkin-painel",
-      "pr": null,
-      "latestReport": null
+      "pr": "https://github.com/danvignati1/catraca_fullcycle/pull/4",
+      "latestReport": "docs/features/F05-checkin-painel/reports/eval-20261201-0946.md"
     },
     "F06": {
       "name": "Cancelamento",
