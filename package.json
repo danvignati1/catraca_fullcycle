@@ -7,6 +7,7 @@
     "down": "bash scripts/down.sh",
     "reset": "bash scripts/reset.sh",
     "gates": "bash scripts/gates.sh",
-    "burst": "bash scripts/burst.sh"
+    "burst": "bash scripts/burst.sh",
+    "flow": "bash scripts/evaluator-flow.sh"
   }
 }
