@@ -6,6 +6,7 @@
     "up": "bash scripts/up.sh",
     "down": "bash scripts/down.sh",
     "reset": "bash scripts/reset.sh",
-    "gates": "bash scripts/gates.sh"
+    "gates": "bash scripts/gates.sh",
+    "burst": "bash scripts/burst.sh"
   }
 }
