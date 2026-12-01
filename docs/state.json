@@ -1,6 +1,6 @@
 {
   "project": "catraca",
-  "updatedAt": "2026-12-01T12:48:14.286Z",
+  "updatedAt": "2026-12-01T12:55:18.540Z",
   "features": {
     "F01": {
       "name": "Fundação & harness",
@@ -52,8 +52,9 @@
     }
   },
   "integration": {
-    "status": "planned",
-    "latestReport": null
+    "status": "done",
+    "latestReport": "docs/integration/eval-20261201-0955.md",
+    "evaluatedCommit": "42901c20940ffd92eb1cb348e7092799c1a832fb"
   },
   "statusValues": [
     "planned",
@@ -61,5 +62,18 @@
     "in_review",
     "changes_requested",
     "done"
-  ]
+  ],
+  "parallelWave": {
+    "wave": 4,
+    "features": [
+      "F04",
+      "F05",
+      "F06"
+    ],
+    "prs": [
+      6,
+      4,
+      5
+    ]
+  }
 }
