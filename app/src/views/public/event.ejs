@@ -1,0 +1,31 @@
+<h1><%= event.name %></h1>
+<dl class="event-details">
+  <dt>Data</dt><dd class="event-when"><%= formatDateTime(event.starts_at) %></dd>
+  <dt>Local</dt><dd class="event-venue"><%= event.venue %></dd>
+  <dt>Preço</dt><dd class="event-price"><%= formatBRL(event.price_cents) %></dd>
+  <dt>Vagas disponíveis</dt><dd class="event-seats" data-available="<%= event.availableSeats %>"><%= event.availableSeats %></dd>
+</dl>
+<% var soldOutShown = event.availableSeats <= 0; %>
+<% var errs = (errors || []).filter(function (e) { return !(soldOutShown && e === 'Ingressos esgotados'); }); %>
+<%- include('../partials/errors', { errors: errs }) %>
+<section class="purchase">
+  <% if (!currentUser) { %>
+    <% if (soldOutShown) { %>
+      <p class="sold-out">Ingressos esgotados</p>
+    <% } else { %>
+      <p><a href="<%= loginNext %>">Entre para comprar</a></p>
+    <% } %>
+  <% } else if (currentUser.role === 'organizer') { %>
+    <p>Organizadores não compram ingressos.</p>
+  <% } else if (soldOutShown) { %>
+    <p class="sold-out">Ingressos esgotados</p>
+  <% } else { %>
+    <form class="stack purchase-form" method="post" action="/events/<%= event.id %>/purchase">
+      <label>Número do cartão (16 dígitos)
+        <input type="text" name="cardNumber" inputmode="numeric" autocomplete="cc-number" required>
+      </label>
+      <button type="submit">Comprar ingresso</button>
+    </form>
+  <% } %>
+</section>
+<p><a href="/">Voltar para a vitrine</a></p>
