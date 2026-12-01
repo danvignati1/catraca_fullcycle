@@ -1,6 +1,6 @@
 {
   "project": "catraca",
-  "updatedAt": "2026-12-01T12:26:12.567Z",
+  "updatedAt": "2026-12-01T12:39:00.326Z",
   "features": {
     "F01": {
       "name": "Fundação & harness",
@@ -21,10 +21,10 @@
     "F03": {
       "name": "Vendas, gateway e vitrine",
       "wave": 3,
-      "status": "planned",
+      "status": "done",
       "branch": "feat/F03-vendas",
-      "pr": null,
-      "latestReport": null
+      "pr": "https://github.com/danvignati1/catraca_fullcycle/pull/3",
+      "latestReport": "docs/features/F03-vendas/reports/eval-20261201-0938.md"
     },
     "F04": {
       "name": "API de parceiros",
