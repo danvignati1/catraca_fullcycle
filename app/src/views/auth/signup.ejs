@@ -1,0 +1,15 @@
+<h1>Criar conta</h1>
+<%- include('../partials/errors') %>
+<form class="stack" method="post" action="/signup">
+  <label>Nome
+    <input type="text" name="name" value="<%= values.name || '' %>" required maxlength="100">
+  </label>
+  <label>E-mail
+    <input type="email" name="email" value="<%= values.email || '' %>" required>
+  </label>
+  <label>Senha (mínimo 6 caracteres)
+    <input type="password" name="password" required minlength="6">
+  </label>
+  <button type="submit">Criar conta</button>
+</form>
+<p>Já tem conta? <a href="/login">Entrar</a></p>
