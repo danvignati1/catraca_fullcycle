@@ -1,0 +1,14 @@
+import type { Express } from 'express';
+import { healthRouter } from './health';
+import { placeholdersRouter } from './placeholders';
+
+/** Registra os routers de cada feature. Cada feature adiciona UMA linha no bloco marcado. */
+export function registerRoutes(app: Express): void {
+  app.use(healthRouter); // F01: GET /health
+
+  // ── Features: adicione sua linha aqui (F02 events, F03 sales, F04 partner, F05 checkin, F06 cancel) ──
+  // ── fim das features ──
+
+  // Provisórias de F01 (/, /org/events, /my/tickets): ficam por último para não sombrear rotas reais.
+  app.use(placeholdersRouter);
+}
