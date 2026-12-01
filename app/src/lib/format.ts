@@ -34,7 +34,7 @@ export function formatBRL(cents: number): string {
 }
 
 /**
- * "100" | "100,00" | "100.00" | "1.234,56" | "1,234.56" | "R$ 10,5" → centavos inteiros.
+ * "100" | "100,00" | "100.00" | "1.234,56" | "R$ 10,5" → centavos inteiros (padrão pt-BR).
  * Retorna null se o texto não for um valor monetário reconhecível. Não valida > 0.
  */
 export function parsePriceToCents(input: unknown): number | null {
@@ -49,9 +49,6 @@ export function parsePriceToCents(input: unknown): number | null {
     [, intPart, decPart] = m;
   } else if ((m = s.match(/^(\d{1,3}(?:\.\d{3})+)(?:,(\d{1,2}))?$/))) {
     intPart = m[1].replace(/\./g, '');
-    decPart = m[2] ?? '';
-  } else if ((m = s.match(/^(\d{1,3}(?:,\d{3})+)(?:\.(\d{1,2}))?$/))) {
-    intPart = m[1].replace(/,/g, '');
     decPart = m[2] ?? '';
   } else {
     return null;

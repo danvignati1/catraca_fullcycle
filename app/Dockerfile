@@ -1,6 +1,8 @@
 FROM node:22-alpine
 
-RUN apk add --no-cache tzdata
+# tzdata para logs no fuso local. O app não depende dele (datas usam offset fixo -03:00
+# em src/lib/format.ts), então a build não falha se o repositório apk estiver inacessível.
+RUN apk add --no-cache tzdata || echo "aviso: tzdata indisponível; seguindo sem (datas do app usam -03:00 fixo)"
 ENV TZ=America/Sao_Paulo
 
 WORKDIR /app
