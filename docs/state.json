@@ -1,6 +1,6 @@
 {
   "project": "catraca",
-  "updatedAt": "2026-12-01T12:47:07.151Z",
+  "updatedAt": "2026-12-01T12:48:14.286Z",
   "features": {
     "F01": {
       "name": "Fundação & harness",
@@ -29,10 +29,10 @@
     "F04": {
       "name": "API de parceiros",
       "wave": 4,
-      "status": "planned",
+      "status": "done",
       "branch": "feat/F04-api-parceiros",
-      "pr": null,
-      "latestReport": null
+      "pr": "https://github.com/danvignati1/catraca_fullcycle/pull/6",
+      "latestReport": "docs/features/F04-api-parceiros/reports/eval-20261201-0947.md"
     },
     "F05": {
       "name": "Check-in & painel",
