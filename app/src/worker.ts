@@ -1,9 +1,15 @@
 import { config } from './config';
 import { pool } from './db/pool';
+import { processDueAttempts } from './sales/gatewayWorker';
 
-// F01: worker ocioso. F03 troca o corpo de tick() por processDueAttempts().
+// F03: aplica as respostas vencidas do gateway simulado (só a ingressos `pending`).
 async function tick(): Promise<void> {
-  // nada a processar em F01
+  // Drena em lotes enquanto houver tentativas vencidas (rajadas grandes não atrasam o ciclo seguinte).
+  for (;;) {
+    const { processed, applied } = await processDueAttempts(50);
+    if (processed > 0) console.log(`[worker] ${processed} resposta(s) do gateway processada(s), ${applied} aplicada(s)`);
+    if (processed < 50) break;
+  }
 }
 
 console.log('[worker] worker up');
@@ -21,7 +27,7 @@ const timer = setInterval(async () => {
   }
 }, config.WORKER_POLL_MS);
 
-const heartbeat = setInterval(() => console.log('[worker] ocioso'), 60_000);
+const heartbeat = setInterval(() => console.log('[worker] ativo'), 60_000);
 
 function shutdown(signal: string) {
   console.log(`[worker] ${signal} recebido, encerrando`);
