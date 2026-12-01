@@ -1,0 +1,20 @@
+<h1>Meus ingressos</h1>
+<% if (!tickets.length) { %>
+  <p>Você ainda não tem ingressos.</p>
+<% } else { %>
+  <table class="tickets">
+    <thead>
+      <tr><th>Evento</th><th>Data</th><th>Status</th><th>Código</th></tr>
+    </thead>
+    <tbody>
+      <% tickets.forEach(function (t) { %>
+        <tr data-event-id="<%= t.event_id %>" data-status="<%= t.status %>">
+          <td class="event-name"><%= t.event_name %></td>
+          <td class="event-when"><%= formatDateTime(t.event_starts_at) %></td>
+          <td class="status status-<%= t.status %>"><%= STATUS_LABELS[t.status] %></td>
+          <td class="ticket-code"><%= t.code %></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+<% } %>
