@@ -1,0 +1,10 @@
+<%# F06: só evento publicado mostra o botão. Cancelado: o aviso `Evento cancelado` já aparece nos dados do evento (F02). %>
+<% if (event.status === 'published') { %>
+  <div class="event-cancel">
+    <h2>Cancelamento</h2>
+    <p class="warning">Cancelar o evento é irreversível: ingressos confirmados serão estornados e pendentes serão cancelados.</p>
+    <form method="post" action="/org/events/<%= event.id %>/cancel">
+      <button type="submit" class="danger">Cancelar evento</button>
+    </form>
+  </div>
+<% } %>
