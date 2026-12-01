@@ -1,0 +1,11 @@
+{
+  "name": "catraca",
+  "private": true,
+  "description": "Catraca — venda de ingressos para pequenos eventos. Este package.json só tem scripts; o app fica em app/.",
+  "scripts": {
+    "up": "bash scripts/up.sh",
+    "down": "bash scripts/down.sh",
+    "reset": "bash scripts/reset.sh",
+    "gates": "bash scripts/gates.sh"
+  }
+}
