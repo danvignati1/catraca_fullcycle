@@ -1,6 +1,6 @@
 {
   "project": "catraca",
-  "updatedAt": "2026-12-01T12:46:42.712Z",
+  "updatedAt": "2026-12-01T12:47:07.151Z",
   "features": {
     "F01": {
       "name": "Fundação & harness",
@@ -45,10 +45,10 @@
     "F06": {
       "name": "Cancelamento",
       "wave": 4,
-      "status": "planned",
+      "status": "done",
       "branch": "feat/F06-cancelamento",
-      "pr": null,
-      "latestReport": null
+      "pr": "https://github.com/danvignati1/catraca_fullcycle/pull/5",
+      "latestReport": "docs/features/F06-cancelamento/reports/eval-20261201-0946.md"
     }
   },
   "integration": {
