@@ -1,0 +1,16 @@
+<%# Campos do formulário de evento (criação e edição). Espera `values` (strings). %>
+<label>Nome
+  <input type="text" name="name" value="<%= values.name %>" maxlength="200" required>
+</label>
+<label>Data e hora de início
+  <input type="datetime-local" name="startsAt" value="<%= values.startsAt %>" required>
+</label>
+<label>Local
+  <input type="text" name="venue" value="<%= values.venue %>" maxlength="200" required>
+</label>
+<label>Lotação
+  <input type="number" name="capacity" value="<%= values.capacity %>" min="1" step="1" required>
+</label>
+<label>Preço (R$)
+  <input type="text" name="price" value="<%= values.price %>" inputmode="decimal" placeholder="100,00" required>
+</label>

@@ -1,0 +1,7 @@
+<h1>Novo evento</h1>
+<%- include('../partials/errors') %>
+<form class="stack" method="post" action="/org/events/new">
+  <%- include('_event-form') %>
+  <button type="submit">Criar evento</button>
+</form>
+<p><a href="/org/events">Voltar para meus eventos</a></p>
